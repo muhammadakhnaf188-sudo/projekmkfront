@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f3d2b">
+    <meta name="description" content="Jelajahi Banyumas, pesan tiket wisata, dan dukung UMKM lokal bersama PassGo.">
+    <title>PassGo — Jelajah Banyumas</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#home" data-view="home" aria-label="PassGo Beranda">
+            <span class="brand-mark" aria-hidden="true">P</span>
+            <span><strong>PassGo</strong><small>Jelajah Banyumas</small></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Navigasi">
+            <button type="button" class="nav-link is-active" data-view="home">Beranda</button>
+            <button type="button" class="nav-link" data-view="destinations">Destinasi</button>
+            <button type="button" class="nav-link" data-view="souvenirs">Oleh-Oleh</button>
+            <button type="button" class="nav-link" data-view="budget">Smart Budget</button>
+            <button type="button" class="nav-link" data-view="trips">Trip Bareng</button>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-button refresh-button" type="button" data-action="refresh" aria-label="Muat ulang katalog" title="Muat ulang katalog">↻</button>
+            <button class="profile-button" type="button" data-view="profile" aria-label="Masuk ke akun"><span aria-hidden="true">♙</span><span id="account-label">Masuk</span></button>
+            <button class="cart-button" type="button" data-view="cart">
+                <span aria-hidden="true">♧</span><span>Keranjang</span><b id="cart-count">0</b>
+            </button>
+        </div>
+    </header>
+
+    <div id="connection-banner" class="connection-banner" role="status" hidden></div>
+    <main id="app" class="app-main" tabindex="-1">
+        <div class="loading-state"><span class="loader"></span><p>Menyiapkan petualanganmu...</p></div>
+    </main>
+
+    <nav class="mobile-nav" aria-label="Navigasi utama">
+        <button type="button" class="mobile-nav-item is-active" data-view="home"><span>⌂</span><small>Beranda</small></button>
+        <button type="button" class="mobile-nav-item" data-view="destinations"><span>⌖</span><small>Wisata</small></button>
+        <button type="button" class="mobile-nav-item" data-view="souvenirs"><span>♧</span><small>Oleh-Oleh</small></button>
+        <button type="button" class="mobile-nav-item" data-view="trips"><span>♧</span><small>Trip</small></button>
+        <button type="button" class="mobile-nav-item" data-view="profile"><span>♙</span><small id="mobile-account-label">Masuk</small></button>
+    </nav>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="dialog-root"></div>
+</body>
+</html>
